@@ -1,0 +1,29 @@
+# warp-free-search
+
+> Warp terminal search integration snippet — keyless multi-engine web search via Warp's MCP support, no API keys. Part of the free-search family.
+
+In plain words: this snippet wires free web search into the Warp terminal's agent through its MCP configuration file.
+
+## Install
+
+- Write `~/.warp/.mcp.json` as `{"free-search": {"command": "npx", "args": ["-y", "free-mcp-search"]}}` — note warp's schema is bare top-level keyed, NOT the claude-style mcpServers wrapper
+- Restart warp; the server auto-spawns (file-based discovery)
+
+## Use
+
+- Heads-up for non-English input: warp's agent-mode detection misfires on non-English short phrases — prefix input with `* ` (star-space) to force agent mode, and the Cmd+I shortcut only works on the English IME
+- Warp agent inference routes through warp's cloud even for custom endpoints (localhost rejected) — free-search still works since MCP servers are local
+
+## Key facts
+
+- 25 keyless engines; engines that soft-block or rate-limit cool down automatically
+- Fan-out mode (`all=true` / engine "all") queries several engines at once and ranks consensus results first
+- Honors HTTP_PROXY/HTTPS_PROXY/NO_PROXY (incl. lowercase) for engine traffic — required in CN-style networks
+- Live per-engine health probe built in — ask the agent which search engines are alive in your network
+- Zero telemetry, zero accounts, zero keys for the keyless tier; optional engine keys only widen coverage
+
+## Family links
+
+- https://github.com/terry2010/free-mcp-search — stdio MCP server shell
+- https://github.com/terry2010/free-search-core — shared engine-chain library
+- https://github.com/terry2010/free-search-cli — terminal CLI shell
