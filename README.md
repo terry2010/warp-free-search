@@ -20,7 +20,7 @@ Warp supports MCP servers — add via Warp Settings → MCP, or your Warp MCP co
 }
 ```
 
-Requires Node.js — the server runs via `npx -y free-mcp-search`. Marketplace submission for one-click install is pending.
+Requires Node.js — the server runs via `npx -y free-mcp-search`.
 
 ## What you get
 
