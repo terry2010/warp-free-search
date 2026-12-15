@@ -6,7 +6,7 @@
 [![llms.txt](https://img.shields.io/badge/llms.txt-agent--readable-purple)](llms.txt)
 
 
-**Zero-config web search for Warp.** 25 keyless engines with failure-aware fallback, cross-engine consensus verification, page fetching, and live engine health probes. No API key. No account. Works with any model. *(Unofficial community integration, not affiliated with Warp.)*
+**Zero-config web search for Warp.** 25 keyless engines with failure-aware fallback, cross-engine consensus ranking, page fetching, and live engine health probes. No API key. No account. Works with any model. *(Unofficial community integration, not affiliated with Warp.)*
 
 ## Install
 
